@@ -149,6 +149,8 @@ const GAMES = [
     tagline: "One minigolf hole a day. Fewest strokes wins.", category: "logic", embed: false },
   { id: "searchle", name: "Searchle", url: "https://searchle.net/",
     tagline: "Guess how the internet finished the search.", category: "logic", embed: false, badge: "Teuteuf" },
+  { id: "play-higher-lower-daily", name: "Higher or Lower Daily", url: "https://playhigherlower.com/daily",
+    tagline: "One shared comparison challenge. Guess which real-world value is higher.", category: "logic", embed: false },
 ];
 
 const CATEGORIES = [
